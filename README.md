@@ -14,23 +14,23 @@ The criteria selected are the ratio of essential expenditures to total expenditu
 * In cases where total expenses equal 0, a division-by-zero error would occur in the initial equation; therefore, this scenario is handled separately, and a score of 100 is assigned.
 
 START
-  READ budget, essentialExpense, totalExpense
-  IF budget ≤ 0 OR essentialExpense < 0 OR totalExpense < 0
-     OR essentialExpense > totalExpense OR totalExpense > budget THEN
-    PRINT "Invalid input"
-    END
-  ELSE IF totalExpense = 0 THEN
-    score ← 100
-  ELSE
-    remainingMoney ← budget - totalExpense
-    equation1 ← (essentialExpense / totalExpense) × 50
-    equation2 ← (remainingMoney / budget) × 50
-    score ← equation1 + equation2
-  IF score < 30 THEN evaluation = "Poor"
-  ELSE IF score < 45 THEN evaluation = "Below average"
-  ELSE IF score < 50 THEN evaluation = "Average"
-  ELSE IF score < 65 THEN evaluation = "Above average"
-  ELSE IF score < 70 THEN evaluation = "Good"
-  ELSE evaluation = "Very good"
-  PRINT score and evaluation
+__READ budget, essentialExpense, totalExpense
+__IF budget ≤ 0 OR essentialExpense < 0 OR totalExpense < 0
+____OR essentialExpense > totalExpense OR totalExpense > budget THEN
+____PRINT "Invalid input"
+____END
+__ELSE IF totalExpense = 0 THEN
+____score ← 100
+__ELSE
+____remainingMoney ← budget - totalExpense
+____equation1 ← (essentialExpense / totalExpense) × 50
+____equation2 ← (remainingMoney / budget) × 50
+____score ← equation1 + equation2
+__IF score < 30 THEN evaluation = "Poor"
+__ELSE IF score < 45 THEN evaluation = "Below average"
+__ELSE IF score < 50 THEN evaluation = "Average"
+__ELSE IF score < 65 THEN evaluation = "Above average"
+__ELSE IF score < 70 THEN evaluation = "Good"
+__ELSE evaluation = "Very good"
+__PRINT score and evaluation
 END
