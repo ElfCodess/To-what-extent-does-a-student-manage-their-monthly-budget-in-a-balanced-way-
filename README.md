@@ -1,36 +1,92 @@
-# To-what-extent-does-a-student-manage-their-monthly-budget-in-a-balanced-way-
-Running an algorithm project assignment in C#
+# To what extent does a student manage their monthly budget in a balanced way?
 
-The purpose of this study is to calculate a budget management score that numerically evaluates how a student manages their monthly budget. This score is determined by considering the share of essential expenses within total spending, as well as the amount remaining in the budget after all expenditures. The result is expressed as a score between 0 and 100, which is then classified according to predefined ranges.
+A C# console project for an Introduction to Algorithms assignment. It calculates a **budget management score** (0-100) that shows how balanced a student's monthly spending is.
 
-The criteria selected are the ratio of essential expenditures to total expenditures, and the ratio of the remaining funds to the initial budget. The first ratio indicates the proportion of total spending allocated to essential needs, while the second shows what portion of the student's initial budget remains unspent. Both indicators are weighted equally, with each assigned a maximum of 50 points. The scoring thresholds are classification criteria developed specifically for this assignment; they are not presented as scientifically validated financial standards.
+## How the score works
 
- Valid Inputs and Assumptions
-* Budget must be greater than 0.
-* Mandatory expenses (`zorunluHarcama`) and total expenses (`tumHarcama`) cannot be negative. 
-* The following condition must hold: 0 ≤ mandatory expenses ≤ total expenses ≤ budget. Any expenditure exceeding the budget is considered an invalid input in this model. 
-* All amounts pertain to the same month and are denominated in Turkish Lira (TRY); numerical values ​​including decimals (kuruş) are accepted. 
-* Mandatory expenses encompass items deemed essential, such as rent, utility bills, transportation, and basic food supplies. 
-* In cases where total expenses equal 0, a division-by-zero error would occur in the initial equation; therefore, this scenario is handled separately, and a score of 100 is assigned.
+The score combines two equally weighted criteria, each worth at most 50 points:
 
+1. **Essential expense ratio:** the share of essential expenses (rent, bills, transport, basic food) in total spending.
+2. **Remaining budget ratio:** the share of the initial budget that is left unspent.
+
+```
+score = (essentialExpense / totalExpense) x 50 + ((budget - totalExpense) / budget) x 50
+```
+
+| Score range | Evaluation |
+|-------------|---------------|
+| 0 - 29.99   | Poor |
+| 30 - 44.99  | Below average |
+| 45 - 49.99  | Average |
+| 50 - 64.99  | Above average |
+| 65 - 69.99  | Good |
+| 70 - 100    | Very good |
+
+The thresholds are classification criteria developed for this assignment. They are not scientifically validated financial standards.
+
+## Valid inputs and assumptions
+
+- `budget` must be greater than 0.
+- `0 <= essentialExpense <= totalExpense <= budget`. Spending above the budget is invalid in this model.
+- All amounts are for the same month, in Turkish Lira (TRY). Decimals are accepted (`1500.50` or `1500,50`).
+- If `totalExpense` is 0, the first ratio would divide by zero, so this case is handled separately and the score is 100.
+
+## Features
+
+- Input validation with a clear message for the broken rule; the program asks again instead of crashing.
+- Score breakdown: essential expense points and remaining budget points, each out of 50, with short comments.
+- Next-level advice: with essential expenses kept fixed, it estimates how much optional spending must be cut to reach the next evaluation level.
+- Option to run another calculation without restarting.
+- Money values use `decimal` instead of `double`.
+
+## Pseudocode
+
+```
 START
-__READ budget, essentialExpense, totalExpense
-__IF budget ≤ 0 OR essentialExpense < 0 OR totalExpense < 0
-____OR essentialExpense > totalExpense OR totalExpense > budget THEN
-____PRINT "Invalid input"
-____END
-__ELSE IF totalExpense = 0 THEN
-____score ← 100
-__ELSE
-____remainingMoney ← budget - totalExpense
-____equation1 ← (essentialExpense / totalExpense) × 50
-____equation2 ← (remainingMoney / budget) × 50
-____score ← equation1 + equation2
-__IF score < 30 THEN evaluation = "Poor"
-__ELSE IF score < 45 THEN evaluation = "Below average"
-__ELSE IF score < 50 THEN evaluation = "Average"
-__ELSE IF score < 65 THEN evaluation = "Above average"
-__ELSE IF score < 70 THEN evaluation = "Good"
-__ELSE evaluation = "Very good"
-__PRINT score and evaluation
+  READ budget, essentialExpense, totalExpense
+  IF invalid input THEN
+      PRINT reason, ask again
+  ELSE IF totalExpense = 0 THEN
+      score <- 100
+  ELSE
+      remainingMoney <- budget - totalExpense
+      equation1 <- (essentialExpense / totalExpense) x 50
+      equation2 <- (remainingMoney / budget) x 50
+      score <- equation1 + equation2
+  DETERMINE evaluation from score thresholds
+  PRINT score breakdown and evaluation
+  PRINT how much optional spending to cut for the next level
 END
+```
+
+## Example run
+
+```
+Enter your monthly budget (TRY): 10000
+Enter your essential expenses (TRY): 4000
+Enter your total expenses (TRY): 8000
+
+--- Result ---
+Essential expense points : 25.00 / 50
+Remaining budget points  : 10.00 / 50
+Total score              : 35.00 / 100
+Evaluation               : Below average
+Comment: 50% of your spending consists of essential expenses.
+Comment: You spent 80% of your budget; the small remainder lowers the score.
+
+To reach the next level (Average, at least 45 points), reduce your optional spending by about 1,156 TRY.
+```
+
+## How to run
+
+Create a .NET console project, replace its code with `project.cs`, then run:
+
+```
+dotnet run
+```
+
+## Possible future improvements
+
+- Spending categories (rent, bills, food, entertainment, subscriptions).
+- Saving results month by month and showing the trend.
+- Unit tests for edge cases (zero spending, spending equal to budget).
