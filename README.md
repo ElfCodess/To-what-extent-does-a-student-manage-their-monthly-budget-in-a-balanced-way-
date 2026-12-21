@@ -84,7 +84,18 @@ Create a .NET console project, replace its code with `project.cs`, then run:
 ```
 dotnet run
 ```
+## Limitations
 
+The score is a simple educational model, not a complete picture of a student's finances. Known limitations:
+
+- **"Balanced" is approximated by two ratios.** The model rewards a high share of essential expenses and a high share of unspent budget. It does not consider savings goals, income stability, or one-off costs.
+- **Spending everything on essentials still scores 50.** For example, with a budget of 10,000 TRY and 10,000 TRY of essential expenses, the score is 50 ("Above average"), even though nothing is left over.
+- **Optional spending is always penalized.** Reasonable leisure spending lowers the essential expense ratio, although some of it is normal in a balanced budget.
+- **Discontinuity at zero spending.** If `totalExpense` is 0, the score is set to 100 to avoid division by zero. Spending just 1 TRY on a non-essential item gives a score of about 50, so the score jumps sharply between these two cases.
+- **Essential expenses are not judged by size.** A student with very high rent can get a good essential ratio without necessarily managing the budget well.
+- **Thresholds are not evenly spaced.** The "Average" (45-49.99) and "Good" (65-69.99) bands are narrow, while "Above average" (50-64.99) is wide. The ranges were chosen for this assignment and are not based on research.
+- **Single-month view.** Each calculation covers one month; trends over time are not analyzed.
+  
 ## Possible future improvements
 
 - Spending categories (rent, bills, food, entertainment, subscriptions).
