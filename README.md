@@ -84,6 +84,15 @@ Create a .NET console project, replace its code with `project.cs`, then run:
 ```
 dotnet run
 ```
+## C# and R versions
+
+The same algorithm is implemented in two languages. Both versions use the same formula, thresholds, validation rules, and output, and give identical results for the same inputs.
+
+| File | Language | Run with |
+|------|----------|----------|
+| `project.cs` | C# | Create a .NET console project, replace its code with `project.cs`, then run `dotnet run` |
+| `project.R` | R | `Rscript project.R` (or `source("project.R")` in an R session) |
+
 ## Limitations
 
 The score is a simple educational model, not a complete picture of a student's finances. Known limitations:
