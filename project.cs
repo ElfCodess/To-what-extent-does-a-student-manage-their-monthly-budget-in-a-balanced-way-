@@ -79,7 +79,7 @@ class Program
             text = text.Replace(",", ".");
 
             decimal value;
-            if (decimal.TryParse(text, NumberStyles.AllowDecimalPoint,
+            if (decimal.TryParse(text, NumberStyles.AllowLeadingSign | NumberStyles.AllowDecimalPoint,
                                  CultureInfo.InvariantCulture, out value))
                 return value;
 
