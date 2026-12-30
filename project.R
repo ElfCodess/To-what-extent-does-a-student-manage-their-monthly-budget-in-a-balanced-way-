@@ -9,6 +9,18 @@
 thresholds <- c(30, 45, 50, 65, 70)
 levels_names <- c("Poor", "Below average", "Average", "Above average", "Good", "Very good")
 
+# ---- Alternative score (v2), based on the 50/30/20 rule of thumb ----
+# Shares are measured against the budget: needs <= 50%, wants <= 30%, savings >= 20%.
+# These are common personal-finance guidelines, not scientifically validated standards.
+needs_limit <- 0.50      # essential expenses / budget
+wants_limit <- 0.30      # optional expenses / budget
+savings_target <- 0.20   # unspent money / budget
+savings_weight <- 40     # points for savings
+needs_weight <- 30       # points for needs
+wants_weight <- 30       # points for wants
+thresholds_v2 <- c(20, 40, 60, 80)   # evenly spaced
+levels_names_v2 <- c("Poor", "Below average", "Average", "Good", "Very good")
+
 # Formats a number with fixed decimals, rounding halves away from zero
 # (same as C# decimal formatting; plain sprintf can round 34.985 down to 34.98)
 fmt <- function(x, digits = 2) {
@@ -154,6 +166,38 @@ next_level_advice <- function(budget, essentialExpense, totalExpense, score) {
   }
 }
 
+clamp01 <- function(x) max(0, min(1, x))
+
+# v2: no division by total spending, so there is no jump near zero spending
+calculate_score_v2 <- function(budget, essentialExpense, totalExpense) {
+  savingsShare <- (budget - totalExpense) / budget
+  needsShare <- essentialExpense / budget
+  wantsShare <- (totalExpense - essentialExpense) / budget
+
+  savingsPoints <- savings_weight * clamp01(savingsShare / savings_target)
+  needsPoints <- needs_weight * clamp01(1 - (needsShare - needs_limit) / (1 - needs_limit))
+  wantsPoints <- wants_weight * clamp01(1 - (wantsShare - wants_limit) / (1 - wants_limit))
+
+  list(savingsPoints = savingsPoints,
+       needsPoints = needsPoints,
+       wantsPoints = wantsPoints,
+       score = round(savingsPoints + needsPoints + wantsPoints, 9))
+}
+
+evaluate_v2 <- function(score) {
+  idx <- which(score < thresholds_v2)
+  if (length(idx) == 0) levels_names_v2[length(levels_names_v2)] else levels_names_v2[idx[1]]
+}
+
+print_result_v2 <- function(r) {
+  cat("\n--- Alternative score (v2: 50/30/20 rule) ---\n")
+  cat("Savings points (target 20% of budget)   : ", fmt(r$savingsPoints, 2), " / 40\n", sep = "")
+  cat("Needs points (limit 50% of budget)      : ", fmt(r$needsPoints, 2), " / 30\n", sep = "")
+  cat("Wants points (limit 30% of budget)      : ", fmt(r$wantsPoints, 2), " / 30\n", sep = "")
+  cat("Total score (v2)                        : ", fmt(r$score, 2), " / 100\n", sep = "")
+  cat("Evaluation (v2)                         : ", evaluate_v2(r$score), "\n", sep = "")
+}
+
 main <- function() {
   cat("=== Student Budget Management Score ===\n")
 
@@ -182,10 +226,15 @@ main <- function() {
     # 4) What is needed to reach the next level?
     next_level_advice(budget, essentialExpense, totalExpense, result$score)
 
+    # 5) Alternative score (v2) shown side by side
+    print_result_v2(calculate_score_v2(budget, essentialExpense, totalExpense))
+
     answer <- tolower(trimws(read_line("\nDo you want to run another calculation? (y/n): ")))
     again <- answer %in% c("y", "yes")
     cat("\n")
   }
 }
 
-main()
+# Other scripts (e.g. batch_scores.R) can set BUDGET_NO_MAIN <- TRUE before
+# source("project.R") to reuse the functions without starting the program.
+if (!exists("BUDGET_NO_MAIN")) main()

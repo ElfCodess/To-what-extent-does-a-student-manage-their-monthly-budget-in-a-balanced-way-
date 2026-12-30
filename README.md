@@ -1,8 +1,8 @@
 # To what extent does a student manage their monthly budget in a balanced way?
 
-A C# console project for an Introduction to Algorithms assignment. It calculates a **budget management score** (0-100) that shows how balanced a student's monthly spending is.
+A console project for an Introduction to Algorithms assignment, implemented in **C#** and **R**. It calculates a **budget management score** (0-100) that shows how balanced a student's monthly spending is. An alternative score (v2) and batch scoring with charts in R are also included.
 
-## How the score works
+## How the score works (v1, original)
 
 The score combines two equally weighted criteria, each worth at most 50 points:
 
@@ -38,6 +38,7 @@ The thresholds are classification criteria developed for this assignment. They a
 - Next-level advice: with essential expenses kept fixed, it estimates how much optional spending must be cut to reach the next evaluation level.
 - Option to run another calculation without restarting.
 - Money values use `decimal` instead of `double`.
+- An alternative score (v2) is printed below the original score (see below).
 
 ## Pseudocode
 
@@ -77,36 +78,65 @@ Comment: You spent 80% of your budget; the small remainder lowers the score.
 To reach the next level (Average, at least 45 points), reduce your optional spending by about 1,156 TRY.
 ```
 
-## How to run
-
-Create a .NET console project, replace its code with `project.cs`, then run:
-
-```
-dotnet run
-```
 ## C# and R versions
 
-The same algorithm is implemented in two languages. Both versions use the same formula, thresholds, validation rules, and output, and give identical results for the same inputs.
+The same algorithm is implemented in two languages. Both versions use the same formulas, thresholds, validation rules, and output, and give identical results for the same inputs.
 
 | File | Language | Run with |
 |------|----------|----------|
 | `project.cs` | C# | Create a .NET console project, replace its code with `project.cs`, then run `dotnet run` |
 | `project.R` | R | `Rscript project.R` (or `source("project.R")` in an R session) |
 
+## Alternative score (v2)
+
+Besides the original score (v1), both programs print a second score based on the 50/30/20 rule of thumb. Shares are measured against the budget: needs (essential expenses) up to 50%, wants (optional expenses) up to 30%, savings at least 20%. These are common personal-finance guidelines, not scientifically validated standards.
+
+| Component | Full points when | Points |
+|-----------|------------------|--------|
+| Savings   | unspent money is at least 20% of the budget | 40 |
+| Needs     | essential expenses are at most 50% of the budget | 30 |
+| Wants     | optional expenses are at most 30% of the budget | 30 |
+
+Points decrease linearly outside these limits. The v2 levels are evenly spaced: Poor (< 20), Below average (< 40), Average (< 60), Good (< 80), Very good (80+). Because v2 does not divide by total spending, it has no jump near zero spending.
+
+The two scores can differ a lot, because v1 weighs the essential share of *spending* heavily while v2 looks at every share of the *budget*. For example, with a budget of 10,000 TRY, 4,000 TRY essential and 8,000 TRY total spending, v1 gives 35.00 and v2 gives 95.71.
+
+```
+--- Alternative score (v2: 50/30/20 rule) ---
+Savings points (target 20% of budget)   : 40.00 / 40
+Needs points (limit 50% of budget)      : 30.00 / 30
+Wants points (limit 30% of budget)      : 25.71 / 30
+Total score (v2)                        : 95.71 / 100
+Evaluation (v2)                         : Very good
+```
+
+## Batch scoring in R
+
+`batch_scores.R` scores every row of a CSV file (`student, month, budget, essential, total`) with both models, saves `scores.csv`, and draws `scores_plot.png`. It reuses the functions of `project.R`, so both files must be in the same folder.
+
+```
+Rscript batch_scores.R               # uses students.csv
+Rscript batch_scores.R my_data.csv   # uses your own file
+```
+
+Invalid rows are not scored; they are listed with an error message in the `error` column. The sample file `students.csv` contains one invalid row on purpose.
+
+![Score chart](scores_plot.png)
+
 ## Limitations
 
-The score is a simple educational model, not a complete picture of a student's finances. Known limitations:
+The scores are simple educational models, not a complete picture of a student's finances. Known limitations (v2 addresses the ones marked "v1 only", and also judges the size of essential expenses):
 
 - **"Balanced" is approximated by two ratios.** The model rewards a high share of essential expenses and a high share of unspent budget. It does not consider savings goals, income stability, or one-off costs.
 - **Spending everything on essentials still scores 50.** For example, with a budget of 10,000 TRY and 10,000 TRY of essential expenses, the score is 50 ("Above average"), even though nothing is left over.
 - **Optional spending is always penalized.** Reasonable leisure spending lowers the essential expense ratio, although some of it is normal in a balanced budget.
-- **Discontinuity at zero spending.** If `totalExpense` is 0, the score is set to 100 to avoid division by zero. Spending just 1 TRY on a non-essential item gives a score of about 50, so the score jumps sharply between these two cases.
+- **Discontinuity at zero spending (v1 only).** If `totalExpense` is 0, the score is set to 100 to avoid division by zero. Spending just 1 TRY on a non-essential item gives a score of about 50, so the score jumps sharply between these two cases.
 - **Essential expenses are not judged by size.** A student with very high rent can get a good essential ratio without necessarily managing the budget well.
-- **Thresholds are not evenly spaced.** The "Average" (45-49.99) and "Good" (65-69.99) bands are narrow, while "Above average" (50-64.99) is wide. The ranges were chosen for this assignment and are not based on research.
+- **Thresholds are not evenly spaced (v1 only).** The "Average" (45-49.99) and "Good" (65-69.99) bands are narrow, while "Above average" (50-64.99) is wide. The ranges were chosen for this assignment and are not based on research.
 - **Single-month view.** Each calculation covers one month; trends over time are not analyzed.
-  
+
 ## Possible future improvements
 
 - Spending categories (rent, bills, food, entertainment, subscriptions).
-- Saving results month by month and showing the trend.
+- Saving results month by month inside the C# program (the R batch script already scores multiple months).
 - Unit tests for edge cases (zero spending, spending equal to budget).
