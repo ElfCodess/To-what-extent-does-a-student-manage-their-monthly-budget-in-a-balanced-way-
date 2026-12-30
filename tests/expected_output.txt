@@ -1,0 +1,608 @@
+=== Student Budget Management Score ===
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): 
+--- Result ---
+Essential expense points : 25.00 / 50
+Remaining budget points  : 10.00 / 50
+Total score              : 35.00 / 100
+Evaluation               : Below average
+Comment: 50% of your spending consists of essential expenses.
+Comment: You spent 80% of your budget; the small remainder lowers the score.
+
+To reach the next level (Average, at least 45 points), reduce your optional spending by about 1,156 TRY.
+
+--- Alternative score (v2: 50/30/20 rule) ---
+Savings points (target 20% of budget)   : 40.00 / 40
+Needs points (limit 50% of budget)      : 30.00 / 30
+Wants points (limit 30% of budget)      : 25.71 / 30
+Total score (v2)                        : 95.71 / 100
+Evaluation (v2)                         : Very good
+
+Do you want to run another calculation? (y/n): 
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): 
+--- Result ---
+Essential expense points : 50.00 / 50
+Remaining budget points  : 0.00 / 50
+Total score              : 50.00 / 100
+Evaluation               : Above average
+Comment: 100% of your spending consists of essential expenses.
+Comment: You spent 100% of your budget; the small remainder lowers the score.
+
+Even if all optional spending were removed, the Good level cannot be reached with these essential expenses; the budget looks too small for them.
+
+--- Alternative score (v2: 50/30/20 rule) ---
+Savings points (target 20% of budget)   : 0.00 / 40
+Needs points (limit 50% of budget)      : 0.00 / 30
+Wants points (limit 30% of budget)      : 30.00 / 30
+Total score (v2)                        : 30.00 / 100
+Evaluation (v2)                         : Below average
+
+Do you want to run another calculation? (y/n): 
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): 
+--- Result ---
+Essential expense points : 50.00 / 50
+Remaining budget points  : 50.00 / 50
+Total score              : 100.00 / 100
+Evaluation               : Very good
+Comment: No spending this month, so the full score was given.
+
+Congratulations, you are at the highest level.
+
+--- Alternative score (v2: 50/30/20 rule) ---
+Savings points (target 20% of budget)   : 40.00 / 40
+Needs points (limit 50% of budget)      : 30.00 / 30
+Wants points (limit 30% of budget)      : 30.00 / 30
+Total score (v2)                        : 100.00 / 100
+Evaluation (v2)                         : Very good
+
+Do you want to run another calculation? (y/n): 
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): 
+--- Result ---
+Essential expense points : 0.00 / 50
+Remaining budget points  : 50.00 / 50
+Total score              : 50.00 / 100
+Evaluation               : Average
+Comment: Only 0% of your spending goes to essential expenses; optional spending dominates.
+Comment: You spent 0% of your budget, leaving a reasonable amount unspent.
+
+To reach the next level (Above average, at least 50 points), reduce your optional spending by about 1 TRY.
+
+--- Alternative score (v2: 50/30/20 rule) ---
+Savings points (target 20% of budget)   : 40.00 / 40
+Needs points (limit 50% of budget)      : 30.00 / 30
+Wants points (limit 30% of budget)      : 30.00 / 30
+Total score (v2)                        : 100.00 / 100
+Evaluation (v2)                         : Very good
+
+Do you want to run another calculation? (y/n): 
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): 
+--- Result ---
+Essential expense points : 50.00 / 50
+Remaining budget points  : 50.00 / 50
+Total score              : 100.00 / 100
+Evaluation               : Very good
+Comment: 100% of your spending consists of essential expenses.
+Comment: You spent 0% of your budget, leaving a reasonable amount unspent.
+
+Congratulations, you are at the highest level.
+
+--- Alternative score (v2: 50/30/20 rule) ---
+Savings points (target 20% of budget)   : 40.00 / 40
+Needs points (limit 50% of budget)      : 30.00 / 30
+Wants points (limit 30% of budget)      : 30.00 / 30
+Total score (v2)                        : 100.00 / 100
+Evaluation (v2)                         : Very good
+
+Do you want to run another calculation? (y/n): 
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): 
+--- Result ---
+Essential expense points : 15.00 / 50
+Remaining budget points  : 0.00 / 50
+Total score              : 15.00 / 100
+Evaluation               : Poor
+Comment: Only 30% of your spending goes to essential expenses; optional spending dominates.
+Comment: You spent 100% of your budget; the small remainder lowers the score.
+
+To reach the next level (Below average, at least 30 points), reduce your optional spending by about 2,170 TRY.
+
+--- Alternative score (v2: 50/30/20 rule) ---
+Savings points (target 20% of budget)   : 0.00 / 40
+Needs points (limit 50% of budget)      : 30.00 / 30
+Wants points (limit 30% of budget)      : 12.86 / 30
+Total score (v2)                        : 42.86 / 100
+Evaluation (v2)                         : Average
+
+Do you want to run another calculation? (y/n): 
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): 
+--- Result ---
+Essential expense points : 0.00 / 50
+Remaining budget points  : 0.00 / 50
+Total score              : 0.00 / 100
+Evaluation               : Poor
+Comment: Only 0% of your spending goes to essential expenses; optional spending dominates.
+Comment: You spent 100% of your budget; the small remainder lowers the score.
+
+To reach the next level (Below average, at least 30 points), reduce your optional spending by about 6,000 TRY.
+
+--- Alternative score (v2: 50/30/20 rule) ---
+Savings points (target 20% of budget)   : 0.00 / 40
+Needs points (limit 50% of budget)      : 30.00 / 30
+Wants points (limit 30% of budget)      : 0.00 / 30
+Total score (v2)                        : 30.00 / 100
+Evaluation (v2)                         : Below average
+
+Do you want to run another calculation? (y/n): 
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): 
+--- Result ---
+Essential expense points : 50.00 / 50
+Remaining budget points  : 0.00 / 50
+Total score              : 50.00 / 100
+Evaluation               : Above average
+Comment: 100% of your spending consists of essential expenses.
+Comment: You spent 100% of your budget; the small remainder lowers the score.
+
+Even if all optional spending were removed, the Good level cannot be reached with these essential expenses; the budget looks too small for them.
+
+--- Alternative score (v2: 50/30/20 rule) ---
+Savings points (target 20% of budget)   : 0.00 / 40
+Needs points (limit 50% of budget)      : 0.00 / 30
+Wants points (limit 30% of budget)      : 30.00 / 30
+Total score (v2)                        : 30.00 / 100
+Evaluation (v2)                         : Below average
+
+Do you want to run another calculation? (y/n): 
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): 
+--- Result ---
+Essential expense points : 50.00 / 50
+Remaining budget points  : 25.00 / 50
+Total score              : 75.00 / 100
+Evaluation               : Very good
+Comment: 100% of your spending consists of essential expenses.
+Comment: You spent 50% of your budget, leaving a reasonable amount unspent.
+
+Congratulations, you are at the highest level.
+
+--- Alternative score (v2: 50/30/20 rule) ---
+Savings points (target 20% of budget)   : 40.00 / 40
+Needs points (limit 50% of budget)      : 30.00 / 30
+Wants points (limit 30% of budget)      : 30.00 / 30
+Total score (v2)                        : 100.00 / 100
+Evaluation (v2)                         : Very good
+
+Do you want to run another calculation? (y/n): 
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): 
+--- Result ---
+Essential expense points : 31.25 / 50
+Remaining budget points  : 10.00 / 50
+Total score              : 41.25 / 100
+Evaluation               : Below average
+Comment: 63% of your spending consists of essential expenses.
+Comment: You spent 80% of your budget; the small remainder lowers the score.
+
+To reach the next level (Average, at least 45 points), reduce your optional spending by about 206 TRY.
+
+--- Alternative score (v2: 50/30/20 rule) ---
+Savings points (target 20% of budget)   : 40.00 / 40
+Needs points (limit 50% of budget)      : 30.00 / 30
+Wants points (limit 30% of budget)      : 30.00 / 30
+Total score (v2)                        : 100.00 / 100
+Evaluation (v2)                         : Very good
+
+Do you want to run another calculation? (y/n): 
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): 
+--- Result ---
+Essential expense points : 25.00 / 50
+Remaining budget points  : 0.00 / 50
+Total score              : 25.00 / 100
+Evaluation               : Poor
+Comment: 50% of your spending consists of essential expenses.
+Comment: You spent 100% of your budget; the small remainder lowers the score.
+
+To reach the next level (Below average, at least 30 points), reduce your optional spending by about 7 TRY.
+
+--- Alternative score (v2: 50/30/20 rule) ---
+Savings points (target 20% of budget)   : 0.00 / 40
+Needs points (limit 50% of budget)      : 30.00 / 30
+Wants points (limit 30% of budget)      : 21.43 / 30
+Total score (v2)                        : 51.43 / 100
+Evaluation (v2)                         : Average
+
+Do you want to run another calculation? (y/n): 
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): 
+--- Result ---
+Essential expense points : 30.00 / 50
+Remaining budget points  : 9.50 / 50
+Total score              : 39.50 / 100
+Evaluation               : Below average
+Comment: 60% of your spending consists of essential expenses.
+Comment: You spent 81% of your budget; the small remainder lowers the score.
+
+To reach the next level (Average, at least 45 points), reduce your optional spending by about 754 TRY.
+
+--- Alternative score (v2: 50/30/20 rule) ---
+Savings points (target 20% of budget)   : 38.00 / 40
+Needs points (limit 50% of budget)      : 30.00 / 30
+Wants points (limit 30% of budget)      : 28.97 / 30
+Total score (v2)                        : 96.97 / 100
+Evaluation (v2)                         : Very good
+
+Do you want to run another calculation? (y/n): 
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): 
+--- Result ---
+Essential expense points : 40.00 / 50
+Remaining budget points  : 8.33 / 50
+Total score              : 48.33 / 100
+Evaluation               : Average
+Comment: 80% of your spending consists of essential expenses.
+Comment: You spent 83% of your budget; the small remainder lowers the score.
+
+To reach the next level (Above average, at least 50 points), reduce your optional spending by about 51 TRY.
+
+--- Alternative score (v2: 50/30/20 rule) ---
+Savings points (target 20% of budget)   : 33.33 / 40
+Needs points (limit 50% of budget)      : 20.00 / 30
+Wants points (limit 30% of budget)      : 30.00 / 30
+Total score (v2)                        : 83.33 / 100
+Evaluation (v2)                         : Very good
+
+Do you want to run another calculation? (y/n): 
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): 
+--- Result ---
+Essential expense points : 20.00 / 50
+Remaining budget points  : 25.00 / 50
+Total score              : 45.00 / 100
+Evaluation               : Average
+Comment: Only 40% of your spending goes to essential expenses; optional spending dominates.
+Comment: You spent 50% of your budget, leaving a reasonable amount unspent.
+
+To reach the next level (Above average, at least 50 points), reduce your optional spending by about 528 TRY.
+
+--- Alternative score (v2: 50/30/20 rule) ---
+Savings points (target 20% of budget)   : 40.00 / 40
+Needs points (limit 50% of budget)      : 30.00 / 30
+Wants points (limit 30% of budget)      : 30.00 / 30
+Total score (v2)                        : 100.00 / 100
+Evaluation (v2)                         : Very good
+
+Do you want to run another calculation? (y/n): 
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): 
+--- Result ---
+Essential expense points : 20.00 / 50
+Remaining budget points  : 10.00 / 50
+Total score              : 30.00 / 100
+Evaluation               : Below average
+Comment: Only 40% of your spending goes to essential expenses; optional spending dominates.
+Comment: You spent 80% of your budget; the small remainder lowers the score.
+
+To reach the next level (Average, at least 45 points), reduce your optional spending by about 1,822 TRY.
+
+--- Alternative score (v2: 50/30/20 rule) ---
+Savings points (target 20% of budget)   : 40.00 / 40
+Needs points (limit 50% of budget)      : 30.00 / 30
+Wants points (limit 30% of budget)      : 22.29 / 30
+Total score (v2)                        : 92.29 / 100
+Evaluation (v2)                         : Very good
+
+Do you want to run another calculation? (y/n): 
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): 
+--- Result ---
+Essential expense points : 25.00 / 50
+Remaining budget points  : 40.00 / 50
+Total score              : 65.00 / 100
+Evaluation               : Good
+Comment: 50% of your spending consists of essential expenses.
+Comment: You spent 20% of your budget, leaving a reasonable amount unspent.
+
+To reach the next level (Very good, at least 70 points), reduce your optional spending by about 259 TRY.
+
+--- Alternative score (v2: 50/30/20 rule) ---
+Savings points (target 20% of budget)   : 40.00 / 40
+Needs points (limit 50% of budget)      : 30.00 / 30
+Wants points (limit 30% of budget)      : 30.00 / 30
+Total score (v2)                        : 100.00 / 100
+Evaluation (v2)                         : Very good
+
+Do you want to run another calculation? (y/n): 
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): 
+--- Result ---
+Essential expense points : 30.00 / 50
+Remaining budget points  : 40.00 / 50
+Total score              : 70.00 / 100
+Evaluation               : Very good
+Comment: 60% of your spending consists of essential expenses.
+Comment: You spent 20% of your budget, leaving a reasonable amount unspent.
+
+Congratulations, you are at the highest level.
+
+--- Alternative score (v2: 50/30/20 rule) ---
+Savings points (target 20% of budget)   : 40.00 / 40
+Needs points (limit 50% of budget)      : 30.00 / 30
+Wants points (limit 30% of budget)      : 30.00 / 30
+Total score (v2)                        : 100.00 / 100
+Evaluation (v2)                         : Very good
+
+Do you want to run another calculation? (y/n): 
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): 
+--- Result ---
+Essential expense points : 31.25 / 50
+Remaining budget points  : 10.00 / 50
+Total score              : 41.25 / 100
+Evaluation               : Below average
+Comment: 63% of your spending consists of essential expenses.
+Comment: You spent 80% of your budget; the small remainder lowers the score.
+
+To reach the next level (Average, at least 45 points), reduce your optional spending by about 412 TRY.
+
+--- Alternative score (v2: 50/30/20 rule) ---
+Savings points (target 20% of budget)   : 40.00 / 40
+Needs points (limit 50% of budget)      : 30.00 / 30
+Wants points (limit 30% of budget)      : 30.00 / 30
+Total score (v2)                        : 100.00 / 100
+Evaluation (v2)                         : Very good
+
+Do you want to run another calculation? (y/n): 
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): 
+--- Result ---
+Essential expense points : 18.75 / 50
+Remaining budget points  : 10.00 / 50
+Total score              : 28.75 / 100
+Evaluation               : Poor
+Comment: Only 38% of your spending goes to essential expenses; optional spending dominates.
+Comment: You spent 80% of your budget; the small remainder lowers the score.
+
+To reach the next level (Below average, at least 30 points), reduce your optional spending by about 170 TRY.
+
+--- Alternative score (v2: 50/30/20 rule) ---
+Savings points (target 20% of budget)   : 40.00 / 40
+Needs points (limit 50% of budget)      : 30.00 / 30
+Wants points (limit 30% of budget)      : 21.43 / 30
+Total score (v2)                        : 91.43 / 100
+Evaluation (v2)                         : Very good
+
+Do you want to run another calculation? (y/n): 
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): 
+--- Result ---
+Essential expense points : 14.29 / 50
+Remaining budget points  : 15.00 / 50
+Total score              : 29.29 / 100
+Evaluation               : Poor
+Comment: Only 29% of your spending goes to essential expenses; optional spending dominates.
+Comment: You spent 70% of your budget; the small remainder lowers the score.
+
+To reach the next level (Below average, at least 30 points), reduce your optional spending by about 102 TRY.
+
+--- Alternative score (v2: 50/30/20 rule) ---
+Savings points (target 20% of budget)   : 40.00 / 40
+Needs points (limit 50% of budget)      : 30.00 / 30
+Wants points (limit 30% of budget)      : 21.43 / 30
+Total score (v2)                        : 91.43 / 100
+Evaluation (v2)                         : Very good
+
+Do you want to run another calculation? (y/n): 
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): 
+--- Result ---
+Essential expense points : 2.50 / 50
+Remaining budget points  : 0.01 / 50
+Total score              : 2.51 / 100
+Evaluation               : Poor
+Comment: Only 5% of your spending goes to essential expenses; optional spending dominates.
+Comment: You spent 100% of your budget; the small remainder lowers the score.
+
+To reach the next level (Below average, at least 30 points), reduce your optional spending by about 4,999 TRY.
+
+--- Alternative score (v2: 50/30/20 rule) ---
+Savings points (target 20% of budget)   : 0.02 / 40
+Needs points (limit 50% of budget)      : 30.00 / 30
+Wants points (limit 30% of budget)      : 2.15 / 30
+Total score (v2)                        : 32.17 / 100
+Evaluation (v2)                         : Below average
+
+Do you want to run another calculation? (y/n): 
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): 
+--- Result ---
+Essential expense points : 33.71 / 50
+Remaining budget points  : 0.56 / 50
+Total score              : 34.26 / 100
+Evaluation               : Below average
+Comment: 67% of your spending consists of essential expenses.
+Comment: You spent 99% of your budget; the small remainder lowers the score.
+
+To reach the next level (Average, at least 45 points), reduce your optional spending by about 1,088 TRY.
+
+--- Alternative score (v2: 50/30/20 rule) ---
+Savings points (target 20% of budget)   : 2.22 / 40
+Needs points (limit 50% of budget)      : 20.00 / 30
+Wants points (limit 30% of budget)      : 29.05 / 30
+Total score (v2)                        : 51.27 / 100
+Evaluation (v2)                         : Average
+
+Do you want to run another calculation? (y/n): 
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): 
+--- Result ---
+Essential expense points : 17.86 / 50
+Remaining budget points  : 3.33 / 50
+Total score              : 21.19 / 100
+Evaluation               : Poor
+Comment: Only 36% of your spending goes to essential expenses; optional spending dominates.
+Comment: You spent 93% of your budget; the small remainder lowers the score.
+
+To reach the next level (Below average, at least 30 points), reduce your optional spending by about 1,835 TRY.
+
+--- Alternative score (v2: 50/30/20 rule) ---
+Savings points (target 20% of budget)   : 13.33 / 40
+Needs points (limit 50% of budget)      : 30.00 / 30
+Wants points (limit 30% of budget)      : 17.14 / 30
+Total score (v2)                        : 60.48 / 100
+Evaluation (v2)                         : Good
+
+Do you want to run another calculation? (y/n): 
+Enter your monthly budget (TRY):   Could not read that as a number. Example: 1500 or 1500.50
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): 
+--- Result ---
+Essential expense points : 41.67 / 50
+Remaining budget points  : 20.00 / 50
+Total score              : 61.67 / 100
+Evaluation               : Above average
+Comment: 83% of your spending consists of essential expenses.
+Comment: You spent 60% of your budget; the small remainder lowers the score.
+
+To reach the next level (Good, at least 65 points), reduce your optional spending by about 28 TRY.
+
+--- Alternative score (v2: 50/30/20 rule) ---
+Savings points (target 20% of budget)   : 40.00 / 40
+Needs points (limit 50% of budget)      : 30.00 / 30
+Wants points (limit 30% of budget)      : 30.00 / 30
+Total score (v2)                        : 100.00 / 100
+Evaluation (v2)                         : Very good
+
+Do you want to run another calculation? (y/n): 
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): Invalid input: Essential expenses cannot be greater than total expenses.
+Please enter the three values again.
+
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): 
+--- Result ---
+Essential expense points : 41.67 / 50
+Remaining budget points  : 20.00 / 50
+Total score              : 61.67 / 100
+Evaluation               : Above average
+Comment: 83% of your spending consists of essential expenses.
+Comment: You spent 60% of your budget; the small remainder lowers the score.
+
+To reach the next level (Good, at least 65 points), reduce your optional spending by about 28 TRY.
+
+--- Alternative score (v2: 50/30/20 rule) ---
+Savings points (target 20% of budget)   : 40.00 / 40
+Needs points (limit 50% of budget)      : 30.00 / 30
+Wants points (limit 30% of budget)      : 30.00 / 30
+Total score (v2)                        : 100.00 / 100
+Evaluation (v2)                         : Very good
+
+Do you want to run another calculation? (y/n): 
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): Invalid input: Total expenses cannot be greater than the budget.
+Please enter the three values again.
+
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): 
+--- Result ---
+Essential expense points : 50.00 / 50
+Remaining budget points  : 25.00 / 50
+Total score              : 75.00 / 100
+Evaluation               : Very good
+Comment: 100% of your spending consists of essential expenses.
+Comment: You spent 50% of your budget, leaving a reasonable amount unspent.
+
+Congratulations, you are at the highest level.
+
+--- Alternative score (v2: 50/30/20 rule) ---
+Savings points (target 20% of budget)   : 40.00 / 40
+Needs points (limit 50% of budget)      : 30.00 / 30
+Wants points (limit 30% of budget)      : 30.00 / 30
+Total score (v2)                        : 100.00 / 100
+Evaluation (v2)                         : Very good
+
+Do you want to run another calculation? (y/n): 
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): Invalid input: Budget must be greater than 0.
+Please enter the three values again.
+
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): 
+--- Result ---
+Essential expense points : 37.50 / 50
+Remaining budget points  : 30.00 / 50
+Total score              : 67.50 / 100
+Evaluation               : Good
+Comment: 75% of your spending consists of essential expenses.
+Comment: You spent 40% of your budget, leaving a reasonable amount unspent.
+
+To reach the next level (Very good, at least 70 points), reduce your optional spending by about 17 TRY.
+
+--- Alternative score (v2: 50/30/20 rule) ---
+Savings points (target 20% of budget)   : 40.00 / 40
+Needs points (limit 50% of budget)      : 30.00 / 30
+Wants points (limit 30% of budget)      : 30.00 / 30
+Total score (v2)                        : 100.00 / 100
+Evaluation (v2)                         : Very good
+
+Do you want to run another calculation? (y/n): 
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): Invalid input: Budget must be greater than 0.
+Please enter the three values again.
+
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): 
+--- Result ---
+Essential expense points : 37.50 / 50
+Remaining budget points  : 30.00 / 50
+Total score              : 67.50 / 100
+Evaluation               : Good
+Comment: 75% of your spending consists of essential expenses.
+Comment: You spent 40% of your budget, leaving a reasonable amount unspent.
+
+To reach the next level (Very good, at least 70 points), reduce your optional spending by about 17 TRY.
+
+--- Alternative score (v2: 50/30/20 rule) ---
+Savings points (target 20% of budget)   : 40.00 / 40
+Needs points (limit 50% of budget)      : 30.00 / 30
+Wants points (limit 30% of budget)      : 30.00 / 30
+Total score (v2)                        : 100.00 / 100
+Evaluation (v2)                         : Very good
+
+Do you want to run another calculation? (y/n): 
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): 
+--- Result ---
+Essential expense points : 24.99 / 50
+Remaining budget points  : 16.65 / 50
+Total score              : 41.65 / 100
+Evaluation               : Below average
+Comment: Only 50% of your spending goes to essential expenses; optional spending dominates.
+Comment: You spent 67% of your budget; the small remainder lowers the score.
+
+To reach the next level (Average, at least 45 points), reduce your optional spending by about 57 TRY.
+
+--- Alternative score (v2: 50/30/20 rule) ---
+Savings points (target 20% of budget)   : 40.00 / 40
+Needs points (limit 50% of budget)      : 30.00 / 30
+Wants points (limit 30% of budget)      : 28.56 / 30
+Total score (v2)                        : 98.56 / 100
+Evaluation (v2)                         : Very good
+
+Do you want to run another calculation? (y/n): 
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): Invalid input: Essential expenses cannot be negative.
+Please enter the three values again.
+
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): 
+--- Result ---
+Essential expense points : 0.00 / 50
+Remaining budget points  : 25.00 / 50
+Total score              : 25.00 / 100
+Evaluation               : Poor
+Comment: Only 0% of your spending goes to essential expenses; optional spending dominates.
+Comment: You spent 50% of your budget, leaving a reasonable amount unspent.
+
+To reach the next level (Below average, at least 30 points), reduce your optional spending by about 100 TRY.
+
+--- Alternative score (v2: 50/30/20 rule) ---
+Savings points (target 20% of budget)   : 40.00 / 40
+Needs points (limit 50% of budget)      : 30.00 / 30
+Wants points (limit 30% of budget)      : 21.43 / 30
+Total score (v2)                        : 91.43 / 100
+Evaluation (v2)                         : Very good
+
+Do you want to run another calculation? (y/n): 
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): Invalid input: Total expenses cannot be negative.
+Please enter the three values again.
+
+Enter your monthly budget (TRY): Enter your essential expenses (TRY): Enter your total expenses (TRY): 
+--- Result ---
+Essential expense points : 25.00 / 50
+Remaining budget points  : 40.00 / 50
+Total score              : 65.00 / 100
+Evaluation               : Good
+Comment: 50% of your spending consists of essential expenses.
+Comment: You spent 20% of your budget, leaving a reasonable amount unspent.
+
+To reach the next level (Very good, at least 70 points), reduce your optional spending by about 26 TRY.
+
+--- Alternative score (v2: 50/30/20 rule) ---
+Savings points (target 20% of budget)   : 40.00 / 40
+Needs points (limit 50% of budget)      : 30.00 / 30
+Wants points (limit 30% of budget)      : 30.00 / 30
+Total score (v2)                        : 100.00 / 100
+Evaluation (v2)                         : Very good
+
+Do you want to run another calculation? (y/n): 

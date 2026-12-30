@@ -1,0 +1,24 @@
+budget,essential,total,v1_score,v1_level,v2_score,v2_level,description
+10000,4000,8000,35.00,Below average,95.71,Very good,typical case
+10000,10000,10000,50.00,Above average,30.00,Below average,everything spent on essentials
+10000,0,0,100.00,Very good,100.00,Very good,no spending
+10000,0,1,50.00,Average,100.00,Very good,almost no spending - nothing essential
+10000,1,1,100.00,Very good,100.00,Very good,almost no spending - all essential
+10000,3000,10000,15.00,Poor,42.86,Average,whole budget spent
+10000,0,10000,0.00,Poor,30.00,Below average,whole budget spent on optional items
+1000,1000,1000,50.00,Above average,30.00,Below average,small budget - all essential
+1000,500,500,75.00,Very good,100.00,Very good,half spent - all essential
+5000,2500,4000,41.25,Below average,100.00,Very good,mixed
+100,50,100,25.00,Poor,51.43,Average,small numbers
+12345.67,6000,10000,39.50,Below average,96.97,Very good,decimal budget
+3000,2000,2500,48.33,Average,83.33,Very good,mostly essential
+10000,2000,5000,45.00,Average,100.00,Very good,v1 exactly 45
+10000,3200,8000,30.00,Below average,92.29,Very good,v1 exactly 30
+10000,1000,2000,65.00,Good,100.00,Very good,v1 exactly 65
+10000,1200,2000,70.00,Very good,100.00,Very good,v1 exactly 70
+10000,5000,8000,41.25,Below average,100.00,Very good,v2 needs exactly at limit
+10000,3000,8000,28.75,Poor,91.43,Very good,v2 savings exactly at target
+10000,2000,7000,29.29,Poor,91.43,Very good,v2 wants exactly at limit
+10000,500,9999,2.51,Poor,32.17,Below average,almost whole budget spent
+9000,6000,8900,34.26,Below average,51.27,Average,student with high essential costs
+15000,5000,14000,21.19,Poor,60.48,Good,high optional spending
