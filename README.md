@@ -89,7 +89,7 @@ The same algorithm is implemented in two languages. Both versions use the same f
 
 ## Alternative score (v2)
 
-Besides the original score (v1), both programs print a second score based on the 50/30/20 rule of thumb. Shares are measured against the budget: needs (essential expenses) up to 50%, wants (optional expenses) up to 30%, savings at least 20%. These are common personal-finance guidelines, not scientifically validated standards.
+Besides the original score (v1), both programs print a second score based on the 50/30/20 rule of thumb. Shares are measured against the budget: needs (essential expenses) up to 50%, wants (optional expenses) up to 30%, savings at least 20%. These are common personal-finance guidelines, not scientifically validated standards. The weights (40/30/30) and the evenly spaced levels were chosen by the author for this project and are not based on research; they can be changed in the constants at the top of `project.cs` and `project.R`.
 
 | Component | Full points when | Points |
 |-----------|------------------|--------|
@@ -99,7 +99,7 @@ Besides the original score (v1), both programs print a second score based on the
 
 Points decrease linearly outside these limits. The v2 levels are evenly spaced: Poor (< 20), Below average (< 40), Average (< 60), Good (< 80), Very good (80+). Because v2 does not divide by total spending, it has no jump near zero spending.
 
-The two scores can differ a lot, because v1 weighs the essential share of *spending* heavily while v2 looks at every share of the *budget*. For example, with a budget of 10,000 TRY, 4,000 TRY essential and 8,000 TRY total spending, v1 gives 35.00 and v2 gives 95.71.
+Neither score is the "right" one; they measure balance in two different ways, and the project keeps both so they can be compared. The two scores can differ a lot, because v1 weighs the essential share of *spending* heavily while v2 looks at every share of the *budget*. For example, with a budget of 10,000 TRY, 4,000 TRY essential and 8,000 TRY total spending, v1 gives 35.00 and v2 gives 95.71.
 
 ```
 --- Alternative score (v2: 50/30/20 rule) ---
@@ -119,7 +119,9 @@ Rscript batch_scores.R               # uses students.csv
 Rscript batch_scores.R my_data.csv   # uses your own file
 ```
 
-Invalid rows are not scored; they are listed with an error message in the `error` column. The sample file `students.csv` contains one invalid row on purpose.
+Invalid rows are not scored; they are listed with an error message in the `error` column.
+
+`students.csv` is **fictional sample data** made up to demonstrate the script (it is not real student data). It contains one invalid row on purpose. The chart below was drawn from it. The generated file `scores.csv` is not stored in the repository; it is created when you run the script.
 
 ![Score chart](scores_plot.png)
 
